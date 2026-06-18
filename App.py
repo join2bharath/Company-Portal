@@ -251,7 +251,7 @@ def newcompany():
         conn = mysql.connector.connect(user='root', password='root', host='localhost', database='1resumeanadb')
         cursor = conn.cursor()
         cursor.execute(
-            "INSERT INTO companytb VALUES ('','" + name + "','" + email + "','" + mobile + "','" + address + "','" + uname + "','" + password + "','waiting','" + cro + "')")
+            "INSERT INTO companytb VALUES (NULL,'" + name + "','" + email + "','" + mobile + "','" + address + "','" + uname + "','" + password + "','waiting','" + cro + "')")
         conn.commit()
         conn.close()
         flash('New Company Register successfully')
@@ -318,7 +318,7 @@ def newjob():
         conn = mysql.connector.connect(user='root', password='root', host='localhost', database='1resumeanadb')
         cursor = conn.cursor()
         cursor.execute(
-            "INSERT INTO jobtb VALUES ('','" + name + "','" + jobt + "','" + Location + "','" + tvoc + "','" + Website + "','" + description + "')")
+            "INSERT INTO jobtb VALUES (NULL,'" + name + "','" + jobt + "','" + Location + "','" + tvoc + "','" + Website + "','" + description + "')")
         conn.commit()
         conn.close()
         flash('NewJob  Register successfully')
@@ -356,7 +356,7 @@ def newuser():
         conn = mysql.connector.connect(user='root', password='root', host='localhost', database='1resumeanadb')
         cursor = conn.cursor()
         cursor.execute(
-            "INSERT INTO regtb VALUES ('','" + name + "','" + mobile + "','" +   email+ "','" + address + "','" + uname + "','" + password + "')")
+            "INSERT INTO regtb VALUES (NULL,'" + name + "','" + mobile + "','" + email + "','" + address + "','" + uname + "','" + password + "')")
         conn.commit()
         conn.close()
         flash('New User  Register successfully')
@@ -449,7 +449,7 @@ def applyjob():
         conn = mysql.connector.connect(user='root', password='root', host='localhost', database='1resumeanadb')
         cursor = conn.cursor()
         cursor.execute(
-            "INSERT INTO applytb VALUES ('','" + name + "','" + jobt + "','" + savename + "','" + session[
+            "INSERT INTO applytb VALUES (NULL,'" + name + "','" + jobt + "','" + savename + "','" + session[
                 "cc"] + "','waiting')")
         conn.commit()
         conn.close()
@@ -567,7 +567,7 @@ def searchjob():
                 conn = mysql.connector.connect(user='root', password='root', host='localhost', database='1resumeanadb')
                 cursor = conn.cursor()
                 cursor.execute(
-                    "INSERT INTO temptb VALUES ('','" + str(data[0]) + "','" + data[1] + "','" + data[2] + "','" + data[
+                    "INSERT INTO temptb VALUES (NULL,'" + str(data[0]) + "','" + data[1] + "','" + data[2] + "','" + data[
                         3] + "','" +
                     data[4] + "','" + data[5] + "','" + data[6] + "')")
                 conn.commit()
