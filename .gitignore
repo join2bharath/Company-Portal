@@ -1,0 +1,35 @@
+# Virtual Environment
+venu/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Database setup scripts (optional)
+setup_db.py
+setup_db.sql
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Flask session
+flask_session/
+
+# Uploads (optional - comment out if you want to keep sample uploads)
+# static/upload/*
+# static/dupload/*
